@@ -1,9 +1,9 @@
-r_squared: 0.0341878944857187
-rmse: 0.218580086553935
+r_squared: 0.0341778555177446
+rmse: 0.218579101416033
 n_features: 20
 n_pitcher_seasons: 3130
 min_pitches: 48
 runs_per_win: 10
 normalization: per-season
 seasons: 2023, 2024, 2025, 2026
-updated: 2026-12-01 02:03:21 UTC
+updated: 2026-12-08 01:55:44 UTC
